@@ -41,13 +41,13 @@ nav a[aria-current]{border-bottom-color:var(--gold)}
 .btn.alt{background:transparent;color:var(--charcoal)}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 
-/* Hero (Home) */
-.hero{background:linear-gradient(rgba(18,16,13,.45),rgba(18,16,13,.65)),url(home-hero-mobile.jpg) center/cover;color:var(--cream);padding:84px 0 72px}
+/* Hero (Home): plain charcoal band, no image */
+.hero{background:var(--charcoal);color:var(--cream);padding:84px 0 72px;border-bottom:1px solid var(--gold)}
 .hero h1{color:var(--cream)}
 .hero p{max-width:34ch;font-size:18px;margin-bottom:24px}
 .hero .btn.alt{color:var(--cream);border-color:var(--cream)}
 .hero :focus-visible{outline-color:var(--cream)}
-@media (min-width:760px){.hero{background-image:linear-gradient(rgba(18,16,13,.4),rgba(18,16,13,.62)),url(home-hero.jpg);padding:130px 0 120px}}
+@media (min-width:760px){.hero{padding:120px 0 110px}}
 
 /* Page header (inner pages): plain sand band, no image */
 .ph{background:var(--sand);padding:60px 0 44px;border-bottom:1px solid var(--line)}
