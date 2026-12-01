@@ -49,12 +49,8 @@ nav a[aria-current]{border-bottom-color:var(--gold)}
 .hero :focus-visible{outline-color:var(--cream)}
 @media (min-width:760px){.hero{background-image:linear-gradient(rgba(18,16,13,.4),rgba(18,16,13,.62)),url(home-hero.jpg);padding:130px 0 120px}}
 
-/* Page header (inner pages) */
-.ph{position:relative;background:var(--sand) center/cover no-repeat;padding:60px 0 44px}
-.ph.frag{background-image:url(fragrance-header.jpg)}
-.ph.fash{background-image:url(fashion-header.jpg)}
-.ph::before{content:"";position:absolute;inset:0;background:rgba(246,241,233,.62)}
-.ph>.wrap{position:relative}
+/* Page header (inner pages): plain sand band, no image */
+.ph{background:var(--sand);padding:60px 0 44px;border-bottom:1px solid var(--line)}
 .ph p{max-width:46ch;color:var(--muted);margin:0}
 
 /* Home tiles and points */
